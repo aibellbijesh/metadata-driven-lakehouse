@@ -1,0 +1,21 @@
+
+# Dataset files
+*.csv
+*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and credentials
+.env
+*.key
+*.pem
+
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
