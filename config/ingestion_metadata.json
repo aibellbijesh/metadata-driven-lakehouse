@@ -1,1 +1,87 @@
-{}
+{
+  "sources": [
+    {
+      "source_name": "orders",
+      "file_name": "olist_orders_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_orders",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    },
+    {
+      "source_name": "customers",
+      "file_name": "olist_customers_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_customers",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    },
+    {
+      "source_name": "order_items",
+      "file_name": "olist_order_items_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_order_items",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    },
+    {
+      "source_name": "order_payments",
+      "file_name": "olist_order_payments_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_order_payments",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    },
+    {
+      "source_name": "order_reviews",
+      "file_name": "olist_order_reviews_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_order_reviews",
+      "options": {
+        "header": "true",
+        "delimiter": ",",
+        "multiLine": "true",
+        "quote": "\"",
+        "escape": "\""
+      }
+    },
+    {
+      "source_name": "products",
+      "file_name": "olist_products_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_products",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    },
+    {
+      "source_name": "sellers",
+      "file_name": "olist_sellers_dataset.csv",
+      "format": "csv",
+      "target_table": "bronze_sellers",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    },
+    {
+      "source_name": "category_translation",
+      "file_name": "product_category_name_translation.csv",
+      "format": "csv",
+      "target_table": "bronze_category_translation",
+      "options": {
+        "header": "true",
+        "delimiter": ","
+      }
+    }
+  ]
+}
