@@ -16,7 +16,8 @@ def order_row(status="delivered", purchase="2018-01-01 10:00:00",
 
 
 def failed_rules(spark, rows, cols, cfg):
-    df = spark.createDataFrame(rows, cols)
+    schema = ", ".join(f"{c} string" for c in cols)   # Bronze is all strings
+    df = spark.createDataFrame(rows, schema)
     return validate(df, cfg).collect()[0]["_failed_rules"]
 
 
